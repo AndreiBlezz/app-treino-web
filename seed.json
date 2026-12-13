@@ -1,0 +1,597 @@
+{
+  "versao": 2,
+  "exercicios": [
+    {
+      "id": "rotacao-externa-elastico",
+      "nome": "Rotação Externa com Elástico",
+      "numSeries": 2,
+      "repsMin": 15,
+      "repsMax": 15,
+      "incrementoKg": 1,
+      "unilateral": false,
+      "variantes": [
+        "Elástico",
+        "Polia"
+      ],
+      "tipo": "elastico",
+      "nota": "Aquecimento"
+    },
+    {
+      "id": "barra-fixa-graviton",
+      "nome": "Barra Fixa Pegada Neutra (Graviton)",
+      "numSeries": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Graviton",
+        "Livre",
+        "Puxada Frontal"
+      ],
+      "nota": "Isolado"
+    },
+    {
+      "id": "supino-inclinado-halteres",
+      "nome": "Supino Inclinado com Halteres",
+      "numSeries": 5,
+      "repsMin": 5,
+      "repsMax": 7,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Máquina",
+        "Crossover"
+      ],
+      "nota": "Isolado"
+    },
+    {
+      "id": "remada-curvada-barra",
+      "nome": "Remada Curvada com Barra",
+      "numSeries": 4,
+      "repsMin": 5,
+      "repsMax": 7,
+      "incrementoKg": 2.5,
+      "unilateral": false,
+      "variantes": [
+        "Barra",
+        "Halteres",
+        "Smith"
+      ],
+      "nota": "Bi-set 3a"
+    },
+    {
+      "id": "elevacao-lateral-halteres",
+      "nome": "Elevação Lateral com Halteres",
+      "numSeries": 4,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 1,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Polia",
+        "Máquina"
+      ],
+      "nota": "Bi-set 3b"
+    },
+    {
+      "id": "crossover-polia-alta",
+      "nome": "Crossover Polia Alta",
+      "numSeries": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 2.5,
+      "unilateral": false,
+      "variantes": [
+        "Polia",
+        "Elástico"
+      ],
+      "nota": "Bi-set 4a"
+    },
+    {
+      "id": "elevacao-invertida-polia",
+      "nome": "Elevação Invertida no Cabo Alto Cruzado",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 2.5,
+      "unilateral": false,
+      "variantes": [
+        "Polia",
+        "Crossover"
+      ],
+      "nota": "Bi-set 4b · falha técnica na última"
+    },
+    {
+      "id": "rosca-direta-ez",
+      "nome": "Rosca Direta com Barra EZ",
+      "numSeries": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Barra EZ",
+        "Halteres",
+        "Polia"
+      ],
+      "nota": "Bi-set 5a"
+    },
+    {
+      "id": "testa-banco-halteres",
+      "nome": "Testa no Banco com Halteres",
+      "numSeries": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Barra EZ"
+      ],
+      "nota": "Bi-set 5b · pegada neutra"
+    },
+    {
+      "id": "rosca-inversa",
+      "nome": "Rosca Inversa",
+      "numSeries": 3,
+      "repsMin": 15,
+      "repsMax": 15,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Barra EZ",
+        "Halteres"
+      ],
+      "nota": "Bi-set 6a · descida em 3s"
+    },
+    {
+      "id": "rosca-punho",
+      "nome": "Rosca de Punho",
+      "numSeries": 3,
+      "repsMin": 15,
+      "repsMax": 20,
+      "incrementoKg": 1,
+      "unilateral": false,
+      "variantes": [
+        "Barra",
+        "Halteres"
+      ],
+      "nota": "Bi-set 6b"
+    },
+    {
+      "id": "hip-thrust-smith",
+      "nome": "Hip Thrust com Barra (Smith)",
+      "numSeries": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Smith",
+        "Barra Livre"
+      ],
+      "nota": "Bi-set 1a"
+    },
+    {
+      "id": "agachamento-goblet",
+      "nome": "Agachamento Goblet",
+      "numSeries": 3,
+      "repsMin": 10,
+      "repsMax": 10,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Haltere",
+        "Anilha"
+      ],
+      "nota": "Bi-set 1b · sem profundidade, banco de referência"
+    },
+    {
+      "id": "agachamento-unilateral-apoiado",
+      "nome": "Agachamento Unilateral Apoiado (sit-to-stand)",
+      "numSeries": 4,
+      "repsMin": 10,
+      "repsMax": 10,
+      "incrementoKg": 2,
+      "unilateral": true,
+      "variantes": [
+        "Step",
+        "Banco"
+      ],
+      "nota": "Bi-set 2a · Direito primeiro · esquerdo faz só 3 séries"
+    },
+    {
+      "id": "cadeira-flexora-unilateral",
+      "nome": "Cadeira Flexora Unilateral",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 12,
+      "incrementoKg": 5,
+      "unilateral": true,
+      "variantes": [
+        "Máquina"
+      ],
+      "nota": "Bi-set 2b · Direito primeiro"
+    },
+    {
+      "id": "step-up-baixo",
+      "nome": "Step Up no Step Baixo",
+      "numSeries": 3,
+      "repsMin": 10,
+      "repsMax": 10,
+      "incrementoKg": 2,
+      "unilateral": true,
+      "variantes": [
+        "Step Baixo",
+        "Caixa Baixa"
+      ],
+      "nota": "Bi-set 3a · Direito primeiro"
+    },
+    {
+      "id": "adutora-maquina",
+      "nome": "Adutora Máquina",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Máquina"
+      ],
+      "nota": "Bi-set 3b"
+    },
+    {
+      "id": "elevacao-perna-reta",
+      "nome": "Elevação de Perna Reta com Caneleira",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 1,
+      "unilateral": true,
+      "variantes": [
+        "Caneleira"
+      ],
+      "nota": "Bi-set 4a · Direito primeiro"
+    },
+    {
+      "id": "soleo-haltere-sentado",
+      "nome": "Sóleo Sentado com Haltere",
+      "numSeries": 3,
+      "repsMin": 15,
+      "repsMax": 20,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Haltere",
+        "Smith"
+      ],
+      "nota": "Bi-set 4b · esquerdo primeiro, anote as reps dele"
+    },
+    {
+      "id": "abdominal-infra",
+      "nome": "Abdominal Infra",
+      "numSeries": 3,
+      "repsMin": 15,
+      "repsMax": 15,
+      "incrementoKg": 1,
+      "unilateral": false,
+      "variantes": [
+        "Solo",
+        "Barra"
+      ],
+      "tipo": "elastico",
+      "nota": "Abdome"
+    },
+    {
+      "id": "prancha-lateral",
+      "nome": "Prancha Lateral",
+      "numSeries": 3,
+      "repsMin": 30,
+      "repsMax": 45,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Solo"
+      ],
+      "tipo": "tempo",
+      "nota": "Abdome"
+    },
+    {
+      "id": "supino-inclinado-b",
+      "nome": "Supino Inclinado com Halteres (hipertrofia)",
+      "numSeries": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Máquina",
+        "Smith"
+      ],
+      "nota": "Bi-set 1a"
+    },
+    {
+      "id": "remada-serrote",
+      "nome": "Remada Serrote com Halteres",
+      "numSeries": 4,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 2,
+      "unilateral": true,
+      "variantes": [
+        "Halteres",
+        "Polia"
+      ],
+      "nota": "Bi-set 1b · Direito primeiro"
+    },
+    {
+      "id": "elevacao-lateral-polia-unilateral",
+      "nome": "Elevação Lateral no Cabo",
+      "numSeries": 5,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 2.5,
+      "unilateral": true,
+      "variantes": [
+        "Polia",
+        "Halteres"
+      ],
+      "nota": "Bi-set 2a · Direito primeiro"
+    },
+    {
+      "id": "rosca-martelo",
+      "nome": "Rosca Martelo",
+      "numSeries": 4,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Corda Polia"
+      ],
+      "nota": "Bi-set 2b"
+    },
+    {
+      "id": "puxada-frontal-aberta",
+      "nome": "Puxada Frontal Aberta",
+      "numSeries": 4,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Polia",
+        "Triângulo",
+        "Articulada"
+      ],
+      "nota": "Bi-set 3a"
+    },
+    {
+      "id": "face-pull-corda",
+      "nome": "Face Pull com Corda",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 2.5,
+      "unilateral": false,
+      "variantes": [
+        "Corda",
+        "Crucifixo Inverso com Halteres"
+      ],
+      "nota": "Bi-set 3b"
+    },
+    {
+      "id": "elevacao-frontal-escapular",
+      "nome": "Elevação Frontal no Plano Escapular",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 1,
+      "unilateral": false,
+      "variantes": [
+        "Halteres"
+      ],
+      "nota": "Bi-set 4a · leve, polegar para cima, até a altura do ombro"
+    },
+    {
+      "id": "encolhimento-halteres",
+      "nome": "Encolhimento com Halteres",
+      "numSeries": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Smith"
+      ],
+      "nota": "Bi-set 4b · 2s no topo"
+    },
+    {
+      "id": "testa-banco-halteres-b",
+      "nome": "Testa no Banco com Halteres (hipertrofia)",
+      "numSeries": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Barra EZ"
+      ],
+      "nota": "Bi-set 5a"
+    },
+    {
+      "id": "rosca-direta-halteres",
+      "nome": "Rosca Direta com Halteres",
+      "numSeries": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 2,
+      "unilateral": false,
+      "variantes": [
+        "Halteres",
+        "Barra EZ"
+      ],
+      "nota": "Bi-set 5b"
+    },
+    {
+      "id": "farm-walk",
+      "nome": "Farm Walk",
+      "numSeries": 3,
+      "repsMin": 20,
+      "repsMax": 30,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Halteres"
+      ],
+      "tipo": "distancia",
+      "nota": "Bi-set 6a"
+    },
+    {
+      "id": "extensao-punho",
+      "nome": "Extensão de Punho com Halter",
+      "numSeries": 3,
+      "repsMin": 15,
+      "repsMax": 20,
+      "incrementoKg": 1,
+      "unilateral": false,
+      "variantes": [
+        "Halter"
+      ],
+      "nota": "Bi-set 6b · esquerdo primeiro, anote as reps dele"
+    },
+    {
+      "id": "hip-thrust-b",
+      "nome": "Hip Thrust com Barra (força)",
+      "numSeries": 3,
+      "repsMin": 6,
+      "repsMax": 8,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Smith",
+        "Barra Livre"
+      ],
+      "nota": "Bi-set 1a"
+    },
+    {
+      "id": "cadeira-flexora-b",
+      "nome": "Cadeira Flexora Unilateral (força)",
+      "numSeries": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "incrementoKg": 5,
+      "unilateral": true,
+      "variantes": [
+        "Máquina"
+      ],
+      "nota": "Bi-set 1b · Direito primeiro · falha técnica na última"
+    },
+    {
+      "id": "abducao-tornozeleira",
+      "nome": "Abdução com Tornozeleira",
+      "numSeries": 3,
+      "repsMin": 15,
+      "repsMax": 15,
+      "incrementoKg": 1,
+      "unilateral": true,
+      "variantes": [
+        "Tornozeleira",
+        "Polia",
+        "Máquina"
+      ],
+      "nota": "Bi-set 2b · Direito primeiro"
+    },
+    {
+      "id": "wall-sit",
+      "nome": "Cadeira Isométrica na Parede (Wall Sit)",
+      "numSeries": 3,
+      "repsMin": 30,
+      "repsMax": 45,
+      "incrementoKg": 5,
+      "unilateral": false,
+      "variantes": [
+        "Parede"
+      ],
+      "tipo": "tempo",
+      "nota": "Bi-set 3a · ângulo raso"
+    }
+  ],
+  "treinos": [
+    {
+      "id": "upper-a",
+      "nome": "Upper A — Força",
+      "exercicioIds": [
+        "rotacao-externa-elastico",
+        "barra-fixa-graviton",
+        "supino-inclinado-halteres",
+        "remada-curvada-barra",
+        "elevacao-lateral-halteres",
+        "crossover-polia-alta",
+        "elevacao-invertida-polia",
+        "rosca-direta-ez",
+        "testa-banco-halteres",
+        "rosca-inversa",
+        "rosca-punho"
+      ]
+    },
+    {
+      "id": "lower-a",
+      "nome": "Lower A — Quadríceps",
+      "exercicioIds": [
+        "hip-thrust-smith",
+        "agachamento-goblet",
+        "agachamento-unilateral-apoiado",
+        "cadeira-flexora-unilateral",
+        "step-up-baixo",
+        "adutora-maquina",
+        "elevacao-perna-reta",
+        "soleo-haltere-sentado",
+        "abdominal-infra",
+        "prancha-lateral"
+      ]
+    },
+    {
+      "id": "upper-b",
+      "nome": "Upper B — Hipertrofia",
+      "exercicioIds": [
+        "rotacao-externa-elastico",
+        "supino-inclinado-b",
+        "remada-serrote",
+        "elevacao-lateral-polia-unilateral",
+        "rosca-martelo",
+        "puxada-frontal-aberta",
+        "face-pull-corda",
+        "elevacao-frontal-escapular",
+        "encolhimento-halteres",
+        "testa-banco-halteres-b",
+        "rosca-direta-halteres",
+        "farm-walk",
+        "extensao-punho"
+      ]
+    },
+    {
+      "id": "lower-b",
+      "nome": "Lower B — Glúteo e Posterior",
+      "exercicioIds": [
+        "hip-thrust-b",
+        "cadeira-flexora-b",
+        "agachamento-unilateral-apoiado",
+        "abducao-tornozeleira",
+        "wall-sit",
+        "adutora-maquina",
+        "elevacao-perna-reta",
+        "soleo-haltere-sentado",
+        "abdominal-infra",
+        "prancha-lateral"
+      ]
+    }
+  ]
+}
