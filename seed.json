@@ -1,5 +1,5 @@
 {
-  "versao": 2,
+  "versao": 3,
   "exercicios": [
     {
       "id": "rotacao-externa-elastico",
@@ -526,7 +526,7 @@
   ],
   "treinos": [
     {
-      "id": "upper-a",
+      "id": "1-upper-a",
       "nome": "Upper A — Força",
       "exercicioIds": [
         "rotacao-externa-elastico",
@@ -543,7 +543,7 @@
       ]
     },
     {
-      "id": "lower-a",
+      "id": "2-lower-a",
       "nome": "Lower A — Quadríceps",
       "exercicioIds": [
         "hip-thrust-smith",
@@ -559,7 +559,7 @@
       ]
     },
     {
-      "id": "upper-b",
+      "id": "3-upper-b",
       "nome": "Upper B — Hipertrofia",
       "exercicioIds": [
         "rotacao-externa-elastico",
@@ -578,7 +578,7 @@
       ]
     },
     {
-      "id": "lower-b",
+      "id": "4-lower-b",
       "nome": "Lower B — Glúteo e Posterior",
       "exercicioIds": [
         "hip-thrust-b",
